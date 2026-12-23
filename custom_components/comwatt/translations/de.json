@@ -1,0 +1,27 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet",
+            "reauth_successful": "Erneute Anmeldung erfolgreich"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "password": "Passwort",
+                    "username": "Benutzername"
+                }
+            },
+            "reauth_confirm": {
+                "description": "Die Comwatt-Integration muss das Konto `{username}` erneut authentifizieren. Bitte gib das aktuelle Passwort ein.",
+                "data": {
+                    "password": "Passwort"
+                }
+            }
+        }
+    }
+}
