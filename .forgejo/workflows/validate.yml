@@ -18,7 +18,7 @@ jobs:
     # `pip install ruff` works just as well.
     container: "nikolaik/python-nodejs:python3.13-nodejs20"
     steps:
-      - uses: "actions/checkout@v4"
+      - uses: "actions/checkout@v7"
       - name: Install ruff
         run: pip install "ruff==0.15.11"
       - name: Run ruff
@@ -29,7 +29,7 @@ jobs:
     # Use an image that ships both Python and Node instead of plain python:3.13.
     container: "nikolaik/python-nodejs:python3.13-nodejs20"
     steps:
-      - uses: "actions/checkout@v4"
+      - uses: "actions/checkout@v7"
       - name: Install test dependencies
         run: pip install -r requirements-test.txt
       - name: Run pytest
@@ -40,7 +40,7 @@ jobs:
     # Use an image that ships both Python and Node instead of plain python:3.13.
     container: "nikolaik/python-nodejs:python3.13-nodejs20"
     steps:
-      - uses: "actions/checkout@v4"
+      - uses: "actions/checkout@v7"
       - name: Install mypy and runtime deps
         run: pip install mypy homeassistant comwatt-client
       - name: Run mypy
