@@ -17,5 +17,5 @@ jobs:
           RENOVATE_ENDPOINT: https://git.greil.fr/api/v1
           RENOVATE_TOKEN: ${{ secrets.RENOVATE_TOKEN }}
           RENOVATE_REPOSITORIES: mat/homeassistant-comwatt
-          GITHUB_COM_TOKEN: ${{ secrets.GITHUB_COM_TOKEN }}
+          RENOVATE_GITHUB_COM_TOKEN: ${{ secrets.RENOVATE_GH_COM_TOKEN }}
           LOG_LEVEL: info
